@@ -1,0 +1,29 @@
+{
+  "slug": "meta-genealogy-connect-match",
+  "name": "Genealogy Connect & Match",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Genealogy & Kinship",
+  "pitch_summary": "Unlock the power of AI-driven kinship probability matching to enhance user engagement by 30% and monetize through CronoCoins transactions, driving an estimated $2,000 in additional revenue per month.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_kinship_probability",
+    "match_friend_similarity",
+    "process_cronocoins_transaction"
+  ],
+  "sample_payload": {
+    "user_id": "123456789",
+    "relative_ids": [
+      "987654321",
+      "456789123"
+    ],
+    "similarity_threshold": 0.75,
+    "cronocoins_amount": 100,
+    "transaction_type": "purchase"
+  },
+  "scopes": [
+    "user_friends",
+    "user_posts",
+    "pages_manage_metadata"
+  ],
+  "payment_url": "https://buy.stripe.com/eVqbJ3gMF3lU8OgfQD9N115"
+}
